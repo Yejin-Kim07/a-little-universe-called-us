@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Our Little Universe ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <h2>Our Universe ♡</h2>
+
+        <div class="nav-links">
+            <a href="#story">Our Story</a>
+            <a href="#memories">Memories</a>
+            <a href="#reasons">Reasons</a>
+            <a href="#dreams">Our Dreams</a>
+            <a href="#letter">My Letter</a>
+        </div>
+
+    </nav>
+<div class="music-player">
+    <p>Our Little Song ♡</p>
+<div class="music-player">
+    <h1><p>Play it first ♡</p></h1>
+
+    <audio controls loop>
+        <source src="music/our-song.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+    <section class="hero">
+
+        <h1>Our Little Universe ❤️</h1>
+
+        <p>
+            A thousand memories,
+            a million little feelings,
+            and one beautiful story.
+        </p>
+
+    </section>
+<section id="countdown">
+    <h2>Since Our Paths Crossed ♡</h2>
+    <p>02 October 2022 ❤️</p>
+    <div id="loveCounter">Our story keeps growing...</div>
+</section>
+
+    <section id="story">
+
+        <h2>How It All Began</h2>
+
+        <p>Every beautiful story has a beginning. but ours is my favorite Arjan ❤️
+I could never forget the day we firat met on that restaurant.
+U looked absolutely amazing.Our first eye contact was everything.
+When we first started talking is was so special. 
+I coudnt't even make it clear that what should i call u.
+Then u Dropped the OG name "PUKU" (my favorite one).
+I've never given u a specific name but i do call u MINE (NONU).
+I never imagined that we will make it this far. its almost been 5 years now.
+ah gosh i love so much.💋   </p>
+
+    </section>
+
+   <section id="memories">
+    <h2>Our Memories ♡</h2>
+    <p>Little moments that mean everything.</p>
+
+<div class="photo-gallery">
+
+    <div class="photo-card">
+        <img src="images/photo1.jpeg" alt="Our memory">
+        <p>The day in Eco Park we had a fight...</p>
+    </div>
+
+    <div class="photo-card">
+        <img src="images/photo2.jpeg" alt="Our memory">
+        <p>OH MY GOD!!! This is the best picture we have together babyyy.</p>
+    </div>
+
+    <div class="photo-card">
+        <img src="images/photo3.jpeg" alt="Our memory">
+        <p>YUPPP!! Our first concert together was so amazing!</p>
+    </div>
+
+</div>
+</section>
+
+    <section id="reasons">
+    <h2>Reasons I Love You so much ♡</h2>
+    <p>Little things about you that make my world special.</p>
+
+    <div class="reasons-container">
+
+        <div class="reason-card">
+            <h3>01. Your Smile</h3>
+            <p>ah from the first day im mad for your smile, i really love when u smile,. it makes my day 1000x better. always keep smiling nontu.</p>
+        </div>
+
+        <div class="reason-card">
+            <h3>02. Your Love</h3>
+            <p>Your love is such a pure feeling i'hve ever felt. i know u love me more than u express. u don't show it but u do. i love the way u take care of ur family. im so grateful. </p>
+        </div>
+
+        <div class="reason-card">
+            <h3>03. Your care</h3>
+            <p>I don't even need to say this. u already know how much u take care of everyone, specially me ofcourse. whenever i wanted to give up u were always there for me. love u always</p>
+        </div>
+
+    </div>
+</section>
+
+   <section id="dreams">
+    <h2>Our Little Dreams ♡</h2>
+    <p>A future full of little things we want to do together.</p>
+
+    <div class="dreams-container">
+
+        <div class="dream-card">
+            <span>🌍</span>
+            <h3>Travel Together</h3>
+            <p>Explore beautiful places together in this world with ur dream bike. we will have all kinda foods of each country we visit. we will do camping together. ahhh dreamsss.</p>
+        </div>
+
+        <div class="dream-card">
+            <span>🏡</span>
+            <h3>Our Little Home</h3>
+            <p>Build a beautiful home together. we will also have ur expensive salon associated wth our home. and future kids , will make a whole country 😂😂</p>
+        </div>
+
+        <div class="dream-card">
+            <span>🌙</span>
+            <h3>Forever Memories</h3>
+            <p> We will keep making memories, year after year. and tell our parents we made it, specially i will tell u that yah I made u stay with me forever. u will see ❤️.</p>
+        </div>
+
+    </div>
+</section>
+
+   <section id="letter">
+
+    <h2>A Little Letter For You 💌</h2>
+    <p>There's something I've been wanting to tell you...</p>
+
+    <button class="envelope-button" onclick="openLetter()">
+        💌 Open Your Letter
+    </button>
+
+    <div id="myLetter" class="letter-box">
+        <h3>To My Nonu ❤️</h3>
+
+        <p>
+            YOUR LETTER GOES HERE.
+            Write everything you want to tell him.
+        </p>
+
+        <p>Forever yours, ♡</p>
+    </div>
+
+</section>
+<script>
+    function openLetter() {
+        document.getElementById("myLetter").style.display = "block";
+    }
+function updateLoveCounter() {
+    const startDate = new Date("2022-10-02T00:00:00");
+    const now = new Date();
+
+    let diff = now - startDate;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const years = Math.floor(days / 365.25);
+    const remainingDays = days % 365;
+
+    const hours = now.getHours();
+    const minutes = now.getMinutes();
+    const seconds = now.getSeconds();
+
+    document.getElementById("loveCounter").innerHTML =
+        years + " years, " + remainingDays + " days<br>" +
+        hours + " hours, " + minutes + " minutes, " + seconds + " seconds ❤️";
+}
+
+updateLoveCounter();
+setInterval(updateLoveCounter, 1000);
+</script>
+<div class="floating-hearts">
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+</div>
+<footer>
+    <p>Made with endless love, just for you. ♡</p>
+    <p>Always you, Nonu. ❤️</p>
+</footer>
+</body>
+</html>
